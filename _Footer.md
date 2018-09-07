@@ -15,7 +15,7 @@
 *make-mac-prefixes.plはnmapインストール時にnmapディレクトリ設置される   
 
 ## Description
-**　1.nmap.sh   **
+**　1.nmap.sh**  
    1)nmap.sh実行開始時にsar.shがcallされ、リソース情報の収集を開始する。   
 　  2)実行サーバ自体の全IPアドレスから、全NWアドレスを計算する。   
 　　   複数インタフェイスを持つ場合は、全て計算する。   
