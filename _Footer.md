@@ -41,7 +41,7 @@
 
 ## Usage
 **　1.nmap.sh**	  
-　          $ bash -x nmap.sh    
+　          `$ bash -x nmap.sh` 
 　　  若しくはcrontabに任意の実行ユーザ、任意の曜日時刻に定期実行するよう記述する。   
            01 14 * * * /usr/local/etc/nmap-tool/nmap.sh   
    
