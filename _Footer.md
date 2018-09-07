@@ -11,7 +11,7 @@
 
 > ** 2.MAC-ADDRESS-Renewal.sh **  　  
 > 2. 1. IEEEのウェブサイトからMACアドレス一覧(oui.txt)の取得(curl)   
-> 2. 1. 1の結果に対し、NMAPフォーマットへ変換後(make-mac-prefixes.pl)に更新   
+> 2. 2. 1の結果に対し、NMAPフォーマットへ変換後(make-mac-prefixes.pl)に更新   
 > *make-mac-prefixes.plはnmapインストール時にnmapディレクトリ設置される   
 
 ## Description
