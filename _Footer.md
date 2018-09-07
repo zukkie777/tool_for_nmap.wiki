@@ -5,13 +5,14 @@
 　これはNMAP利用時の支援ツールであり、その主なスクリプトとその概要は二つである。
 
 > **　1.nmap.sh   **  
->    1. 1. LAN内のNWアドレス自体の探索   
->    1. 2. NMAP実行サーバ自身の全IPアドレスから、NWアドレスの計算(ipcalc)   
->    1. 3.　1の結果に対しディスカバリ(nmap)を実行し、XMLファイルへ出力    
-> ** 2.MAC-ADDRESS-Renewal.sh **  
-> 　　  2.1　IEEEのウェブサイトからMACアドレス一覧(oui.txt)の取得(curl)   
-> 　　　　　　2.2.1の結果に対し、NMAPフォーマットへ変換後(make-mac-prefixes.pl)に更新   
-> 　　　　*make-mac-prefixes.plはnmapインストール時にnmapディレクトリ設置される   
+> 1. 1. LAN内のNWアドレス自体の探索   
+> 1. 2. NMAP実行サーバ自身の全IPアドレスから、NWアドレスの計算(ipcalc)   
+> 1. 3. 1の結果に対しディスカバリ(nmap)を実行し、XMLファイルへ出力    
+
+> ** 2.MAC-ADDRESS-Renewal.sh **  　  
+> 2. 1. IEEEのウェブサイトからMACアドレス一覧(oui.txt)の取得(curl)   
+> 2. 1. 1の結果に対し、NMAPフォーマットへ変換後(make-mac-prefixes.pl)に更新   
+> *make-mac-prefixes.plはnmapインストール時にnmapディレクトリ設置される   
 
 ## Description
 **　1.nmap.sh   **
