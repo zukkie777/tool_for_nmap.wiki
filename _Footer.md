@@ -51,8 +51,8 @@
            `01 14 * * * /usr/local/etc/nmap-tool/MAC-ADDRESS-Renewal.sh` 
 
 ## Install   
-           `$ cd /usr/local/etc/ `   
-           `$ tar xvzf nmap-tool.tgz `   
+           `$ cd /usr/local/etc/`  
+           `$ tar xvzf nmap-tool.tgz`     
     *必要な全ディレクトリ、全ファイルが展開される。   
            `$ vi auth.txt ` 
     sodoers上でnmapを許可したユーザのパスワードを記述する。   
