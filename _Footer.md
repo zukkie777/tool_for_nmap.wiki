@@ -50,9 +50,9 @@
 　　  若しくはcrontabに任意の実行ユーザ、任意の曜日時刻に定期実行するよう記述する。   
            `01 14 * * * /usr/local/etc/nmap-tool/MAC-ADDRESS-Renewal.sh` 
 
-## Install   
-           `$ cd /usr/local/etc/`  
-           `$ tar xvzf nmap-tool.tgz`     
+## Install  
+`$ cd /usr/local/etc/  `  
+`$ tar xvzf nmap-tool.tgz`  
     *必要な全ディレクトリ、全ファイルが展開される。   
            `$ vi auth.txt ` 
     sodoers上でnmapを許可したユーザのパスワードを記述する。   
