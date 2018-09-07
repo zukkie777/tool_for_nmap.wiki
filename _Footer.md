@@ -41,13 +41,13 @@
 
 ## Usage
 **　1.nmap.sh**	  
-　          `$ bash -x nmap.sh` 
-　　  若しくはcrontabに任意の実行ユーザ、任意の曜日時刻に定期実行するよう記述する。   
+　          `$ bash -x nmap.sh`  
+若しくはcrontabに任意の実行ユーザ、任意の曜日時刻に定期実行するよう記述する。   
            `01 14 * * * /usr/local/etc/nmap-tool/nmap.sh `  
    
 **2.MAC-ADDRESS-Renewal.sh **   
-           `$bash -x MAC-ADDRESS-Renewal.sh` 
-　　  若しくはcrontabに任意の実行ユーザ、任意の曜日時刻に定期実行するよう記述する。   
+           `$bash -x MAC-ADDRESS-Renewal.sh`  
+若しくはcrontabに任意の実行ユーザ、任意の曜日時刻に定期実行するよう記述する。   
            `01 14 * * * /usr/local/etc/nmap-tool/MAC-ADDRESS-Renewal.sh` 
 
 ## Install  
