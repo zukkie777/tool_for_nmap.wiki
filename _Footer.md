@@ -23,14 +23,14 @@
 5. 結果をXMLフォーマットに出力する。   
 6. 1の実行開始直後にcallされたsar.shのリソース情報へnmapによるディスカバリ開始・終了時刻をマッピングする(sar-result_and_nmap-log.sh)   
 
-**2.MAC-ADDRESS-Renewal.sh   **
-  1)IEEEのWebサイトからMACアドレス一覧(oui.txt)の取得(curl)する。   
+**2.MAC-ADDRESS-Renewal.sh**
+1. IEEEのWebサイトからMACアドレス一覧(oui.txt)の取得(curl)する。   
  　　*IEEEのURLは適宜変更されることがあり、また応答ステータスコードが200以外の場合は、   
 　　  正常取得不可となることがわかっているため、その場合は以降の全処理を停止させることとしている。   
-　 2)現在のnmapの持つMACアドレス一覧ファイル(nmap_mac_prefixes)のバックアップを取得する。   
-　 3)1)の実行結果(oui.txt)をnmapフォーマット(nmap_mac_prefixes)に変換する。   
+2. 現在のnmapの持つMACアドレス一覧ファイル(nmap_mac_prefixes)のバックアップを取得する。   
+3. 1の実行結果(oui.txt)をnmapフォーマット(nmap_mac_prefixes)に変換する。   
 　　  *nmapインストール時に配置される：make-mac-prefixes.plを用いて実行する。   
- 4)2)のバックアップと3)の上書いた実行結果の差分を取得して全処理終了   
+4. 2のバックアップと3)の上書いた実行結果の差分を取得して全処理終了   
 　　  *次回のnmap.sh実行時から、更新されたMACアドレスにて処理が実施される。   
 
 ## Demo
