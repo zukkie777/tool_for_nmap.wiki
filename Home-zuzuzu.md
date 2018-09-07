@@ -1,6 +1,22 @@
-# プロジェクト・タイトル
-ここにプロジェクトの概要を書きます。 行末にスペースを2つ入れると
-改行されます。  
+## Name
+　NMAP-SUPPORT-TOOL
+
+
+
+## Overview
+　これはNMAP利用時の支援ツールであり、その主なスクリプトとその概要は二つである。
+
+　1.nmap.sh
+　　1)LAN内のNWアドレス自体の探索
+  NMAP実行サーバ自身の全IPアドレスから、NWアドレスの計算(ipcalc)
+　　2)1)結果に対しディスカバリ(nmap)を実行し、XMLファイルへ出力
+　2)MAC-ADDRESS-Renewal.sh
+　　1)IEEEのウェブサイトからMACアドレス一覧(oui.txt)の取得(curl)
+　　2)1)結果に対し、NMAPフォーマットへ変換後(make-mac-prefixes.pl)に更新
+　　　*make-mac-prefixes.plはnmapインストール時にnmapディレクトリ設置される
+
+
+
 
 段落を分けるには、空行 を入れます。
 
