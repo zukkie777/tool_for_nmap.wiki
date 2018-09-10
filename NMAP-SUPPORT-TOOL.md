@@ -41,7 +41,7 @@
 ## VS. 
 
 ## Requirement
-　事前にnmapとzenmapを以下本家サイトからインストールする必要がある。
+　事前にnmapとzenmapを以下本家サイトからインストールする必要がある。　　
 　https://nmap.org/
 
 ## Usage
